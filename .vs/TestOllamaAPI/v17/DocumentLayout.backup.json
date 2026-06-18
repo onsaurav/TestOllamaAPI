@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\workspace\\practice\\TestOllamaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\services\\conversationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\services\\conversationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\services\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\services\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\services\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\controllers\\conversationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\controllers\\conversationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\services\\iconversationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\services\\iconversationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\models\\conversationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\models\\conversationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\models\\chatrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\models\\chatrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\models\\conversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\models\\conversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|d:\\workspace\\practice\\testollamaapi\\testollamaapi\\models\\generateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64BD9F4D-3D97-4B07-A9ED-6819396C2F43}|TestOllamaAPI\\TestOllamaAPI.csproj|solutionrelative:testollamaapi\\models\\generateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConversationController.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Controllers\\ConversationController.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Controllers\\ConversationController.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Controllers\\ConversationController.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Controllers\\ConversationController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:58:11.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Models\\Message.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\Message.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:53:48.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Conversation.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\Conversation.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Models\\Conversation.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\Conversation.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Models\\Conversation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:53:33.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Dockerfile",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Dockerfile",
+              "RelativeToolTip": "TestOllamaAPI\\Dockerfile",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-17T05:14:36.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Program.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Program.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T04:40:30.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Controllers\\ChatController.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T04:39:05.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConversationService.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\ConversationService.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Services\\ConversationService.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\ConversationService.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Services\\ConversationService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAUwFgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:55:50.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OllamaService.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\OllamaService.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Services\\OllamaService.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\OllamaService.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Services\\OllamaService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T04:35:51.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOllamaService.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\IOllamaService.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Services\\IOllamaService.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\IOllamaService.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Services\\IOllamaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T04:35:30.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatRequest.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\ChatRequest.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Models\\ChatRequest.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\ChatRequest.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Models\\ChatRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:54:20.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConversationResponse.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\ConversationResponse.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Models\\ConversationResponse.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\ConversationResponse.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Models\\ConversationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:54:51.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IConversationService.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\IConversationService.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Services\\IConversationService.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Services\\IConversationService.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Services\\IConversationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T05:55:23.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Models\\ApiResponse.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T04:34:46.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GenerateResponse.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\GenerateResponse.cs",
+              "RelativeDocumentMoniker": "TestOllamaAPI\\Models\\GenerateResponse.cs",
+              "ToolTip": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\Models\\GenerateResponse.cs",
+              "RelativeToolTip": "TestOllamaAPI\\Models\\GenerateResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T04:34:27.604Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

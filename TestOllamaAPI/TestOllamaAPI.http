@@ -1,0 +1,6 @@
+@TestOllamaAPI_HostAddress = http://localhost:5220
+
+GET {{TestOllamaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

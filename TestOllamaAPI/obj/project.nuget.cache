@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZFvxBSGrk6g=",
+  "success": true,
+  "projectFilePath": "D:\\workspace\\practice\\TestOllamaAPI\\TestOllamaAPI\\TestOllamaAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kartik\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.12\\microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
+    "C:\\Users\\kartik\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\kartik\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
+    "C:\\Users\\kartik\\.nuget\\packages\\scalar.aspnetcore\\2.16.3\\scalar.aspnetcore.2.16.3.nupkg.sha512"
+  ],
+  "logs": []
+}

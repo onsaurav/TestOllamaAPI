@@ -1,0 +1,79 @@
+.message-content {
+  padding: 0.875rem 1.125rem;
+  border-radius: 12px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  word-break: break-word;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.message-content-assistant {
+  background: #1e293b;
+  max-width: 100%;
+}
+
+.message-content-user {
+  background: #1e3a5f;
+}
+
+.message-content p {
+  margin: 0 0 0.75rem;
+}
+
+.message-content p:last-child {
+  margin-bottom: 0;
+}
+
+.message-content .msg-year {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+.message-content .msg-stat {
+  color: #86efac;
+  font-weight: 500;
+}
+
+.message-content .msg-list {
+  margin: 0.5rem 0 0.75rem;
+  padding: 0.5rem 0 0.5rem 1.5rem;
+  list-style: none;
+  border-left: 2px solid #334155;
+}
+
+.message-content .msg-list:last-child {
+  margin-bottom: 0;
+}
+
+.message-content .msg-list li {
+  position: relative;
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
+}
+
+.message-content .msg-list li::before {
+  content: '•';
+  position: absolute;
+  left: -1rem;
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+.message-content .msg-list li:last-child {
+  margin-bottom: 0;
+}
+
+.message-content .msg-list-inline {
+  margin: 0.35rem 0;
+}
+
+.message-content .msg-mixed p,
+.message-content .msg-lines p {
+  margin-bottom: 0.5rem;
+}
+
+.message-content .msg-lines p:last-child {
+  margin-bottom: 0;
+}
